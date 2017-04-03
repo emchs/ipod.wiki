@@ -1,1 +1,2 @@
-Welcome to the ipod wiki!
+# Hier kann ich diverse Informationen erfassen.
+
